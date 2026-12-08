@@ -1,0 +1,103 @@
+course,stage,design,seed,fold,n,variables
+Mathematics,Background,CV,42,0,1,failures
+Mathematics,Background,CV,42,1,2,failures|goout
+Mathematics,Background,CV,42,2,1,failures
+Mathematics,Background,CV,42,3,3,Fedu|failures|goout
+Mathematics,Background,CV,42,4,2,failures|goout
+Mathematics,Background,CV,73,0,1,failures
+Mathematics,Background,CV,73,1,2,Medu|failures
+Mathematics,Background,CV,73,2,3,Medu|failures|goout
+Mathematics,Background,CV,73,3,2,Medu|failures
+Mathematics,Background,CV,73,4,2,age|failures
+Mathematics,Background,CV,109,0,2,failures|goout
+Mathematics,Background,CV,109,1,1,failures
+Mathematics,Background,CV,109,2,2,failures|goout
+Mathematics,Background,CV,109,3,3,Medu|failures|goout
+Mathematics,Background,CV,109,4,2,Medu|failures
+Mathematics,Background,School,42,0,2,Fedu|studytime
+Mathematics,Background,School,42,1,2,failures|goout
+Mathematics,Period 1,CV,42,0,3,age|failures|G1
+Mathematics,Period 1,CV,42,1,2,failures|G1
+Mathematics,Period 1,CV,42,2,2,Medu|G1
+Mathematics,Period 1,CV,42,3,2,failures|G1
+Mathematics,Period 1,CV,42,4,1,G1
+Mathematics,Period 1,CV,73,0,2,age|G1
+Mathematics,Period 1,CV,73,1,1,G1
+Mathematics,Period 1,CV,73,2,2,failures|G1
+Mathematics,Period 1,CV,73,3,2,failures|G1
+Mathematics,Period 1,CV,73,4,2,age|G1
+Mathematics,Period 1,CV,109,0,2,age|G1
+Mathematics,Period 1,CV,109,1,2,failures|G1
+Mathematics,Period 1,CV,109,2,2,age|G1
+Mathematics,Period 1,CV,109,3,2,age|G1
+Mathematics,Period 1,CV,109,4,2,failures|G1
+Mathematics,Period 1,School,42,0,1,G1
+Mathematics,Period 1,School,42,1,2,age|G1
+Mathematics,Period 2,CV,42,0,2,failures|G2
+Mathematics,Period 2,CV,42,1,1,G2
+Mathematics,Period 2,CV,42,2,1,G2
+Mathematics,Period 2,CV,42,3,1,G2
+Mathematics,Period 2,CV,42,4,1,G2
+Mathematics,Period 2,CV,73,0,1,G2
+Mathematics,Period 2,CV,73,1,1,G2
+Mathematics,Period 2,CV,73,2,1,G2
+Mathematics,Period 2,CV,73,3,2,failures|G2
+Mathematics,Period 2,CV,73,4,1,G2
+Mathematics,Period 2,CV,109,0,1,G2
+Mathematics,Period 2,CV,109,1,1,G2
+Mathematics,Period 2,CV,109,2,2,failures|G2
+Mathematics,Period 2,CV,109,3,1,G2
+Mathematics,Period 2,CV,109,4,1,G2
+Mathematics,Period 2,School,42,0,2,G1|G2
+Mathematics,Period 2,School,42,1,1,G2
+Portuguese,Background,CV,42,0,4,Medu|studytime|failures|Dalc
+Portuguese,Background,CV,42,1,4,Medu|studytime|failures|Dalc
+Portuguese,Background,CV,42,2,4,Medu|studytime|failures|Dalc
+Portuguese,Background,CV,42,3,4,Medu|studytime|failures|Walc
+Portuguese,Background,CV,42,4,4,Fedu|studytime|failures|Walc
+Portuguese,Background,CV,73,0,3,Medu|failures|Walc
+Portuguese,Background,CV,73,1,4,Medu|studytime|failures|Dalc
+Portuguese,Background,CV,73,2,3,Medu|failures|Walc
+Portuguese,Background,CV,73,3,4,Medu|studytime|failures|Dalc
+Portuguese,Background,CV,73,4,4,Medu|studytime|failures|Dalc
+Portuguese,Background,CV,109,0,4,Medu|studytime|failures|Dalc
+Portuguese,Background,CV,109,1,4,Medu|studytime|failures|Dalc
+Portuguese,Background,CV,109,2,4,Medu|studytime|failures|Dalc
+Portuguese,Background,CV,109,3,3,Medu|studytime|failures
+Portuguese,Background,CV,109,4,5,Medu|studytime|failures|freetime|Dalc
+Portuguese,Background,School,42,0,3,Fedu|failures|Walc
+Portuguese,Background,School,42,1,4,Medu|studytime|failures|Dalc
+Portuguese,Period 1,CV,42,0,2,health|G1
+Portuguese,Period 1,CV,42,1,1,G1
+Portuguese,Period 1,CV,42,2,1,G1
+Portuguese,Period 1,CV,42,3,1,G1
+Portuguese,Period 1,CV,42,4,1,G1
+Portuguese,Period 1,CV,73,0,1,G1
+Portuguese,Period 1,CV,73,1,1,G1
+Portuguese,Period 1,CV,73,2,1,G1
+Portuguese,Period 1,CV,73,3,1,G1
+Portuguese,Period 1,CV,73,4,1,G1
+Portuguese,Period 1,CV,109,0,1,G1
+Portuguese,Period 1,CV,109,1,1,G1
+Portuguese,Period 1,CV,109,2,1,G1
+Portuguese,Period 1,CV,109,3,1,G1
+Portuguese,Period 1,CV,109,4,1,G1
+Portuguese,Period 1,School,42,0,2,health|G1
+Portuguese,Period 1,School,42,1,1,G1
+Portuguese,Period 2,CV,42,0,1,G2
+Portuguese,Period 2,CV,42,1,2,G1|G2
+Portuguese,Period 2,CV,42,2,1,G2
+Portuguese,Period 2,CV,42,3,1,G2
+Portuguese,Period 2,CV,42,4,1,G2
+Portuguese,Period 2,CV,73,0,1,G2
+Portuguese,Period 2,CV,73,1,1,G2
+Portuguese,Period 2,CV,73,2,1,G2
+Portuguese,Period 2,CV,73,3,2,G1|G2
+Portuguese,Period 2,CV,73,4,1,G2
+Portuguese,Period 2,CV,109,0,2,G1|G2
+Portuguese,Period 2,CV,109,1,1,G2
+Portuguese,Period 2,CV,109,2,1,G2
+Portuguese,Period 2,CV,109,3,1,G2
+Portuguese,Period 2,CV,109,4,2,G1|G2
+Portuguese,Period 2,School,42,0,1,G2
+Portuguese,Period 2,School,42,1,1,G2

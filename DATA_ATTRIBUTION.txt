@@ -1,0 +1,4 @@
+Student Performance. Paulo Cortez (2014), UCI Machine Learning Repository.
+https://doi.org/10.24432/C5TG7T
+License: Creative Commons Attribution 4.0 International, https://creativecommons.org/licenses/by/4.0/
+The two CSV files, student.txt and student-merge.R are unchanged from the student.zip member supplied by the author. The course files overlap in participants. Use them separately to reproduce this analysis.
